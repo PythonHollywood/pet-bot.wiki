@@ -1,4 +1,4 @@
-pet.py contains the Pet class, which provides the framework for any token pet and all its history and states.)<br /> 
+pet.py contains the Pet class, which defines the basic properties of any token pet, including its history and states.<br /> 
 
 ***
 
