@@ -1,3 +1,7 @@
+pet.py contains the Pet()<br />
+
+***
+
 **__init__(self, state_file='', initial_state=None, **kwargs)**<br />
 Creator method. Takes a state JSON file, an initial state or keyword arguments to define initial states. If not supplied, uses defaults. <br />
 
@@ -15,4 +19,3 @@ Adjusts some states, e.g., hunger, as time progresses.<br />
 ***
 **_update_state_file()**<br />
 Updates state.json with the current state.
-***
