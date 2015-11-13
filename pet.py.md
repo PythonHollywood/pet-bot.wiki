@@ -10,3 +10,9 @@ Parameters<br />
    keyword argument wildcard is an alternate way to define initial state variables; overrides initial_state and state_file.
 
 ***
+**increment_time()**<br />
+Adjusts some states, e.g., hunger, as time progresses.<br />
+***
+**_update_state_file()**<br />
+Updates state.json with the current state.
+***
